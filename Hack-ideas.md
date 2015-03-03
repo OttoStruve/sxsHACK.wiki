@@ -1,2 +1,2 @@
 
-- **Discovery and characterization of young brown dwarfs** This is basically me finishing my dissertation.  I have several well-defined tasks left to do, so a Hack Day could be a good opportunity to clear these out and write about them.  This will probably be solitary, but I would be happy to show off some neat Pandas DataFrame tricks I've been doing lately.  (gully)
+- **Discovery and characterization of young brown dwarfs.** This is basically me finishing my dissertation.  I have several well-defined tasks left to do, so a Hack Day could be a good opportunity to clear these out and write about them.  This will probably be solitary, but I would be happy to show off some neat Pandas DataFrame tricks I've been doing lately.  (gully)
